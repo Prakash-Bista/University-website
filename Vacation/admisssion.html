@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admissionpic
+        {
+            width: 1000px;
+            height: 500px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 120px;
+            display: block;
+        }
+        .explorepic
+        {
+            width: 1000px;
+            height: 500px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 120px;
+            display: none;
+        }
+        #financialAid
+        {
+            display: flex;
+            margin: 50px;
+            justify-content: space-between;    
+        }
+        #secondfinancialAid
+        {
+            display: flex;
+            margin: 50px;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="name">
+            <div id="who">
+                <a href="/Vacation/main.html" target="_main" style="text-decoration: none; color: white;"><b>Himalayan University</b></a>
+            </div>
+            <div id="main_menu">
+                <div style="margin-right: 30px; padding-top: 5px;">
+                    Information for:
+                </div>
+                <div id="newheader">
+                    <a href="/Vacation/Student.html" target="_main" id="text">Students</a>
+                </div>
+                <div  id="newheader">
+                    <a href="/Vacation/faculty&staff.html" target="_main" id="text">Faculty & staff</a>
+                </div>
+                <div id="newheader">
+                    <a href="/Vacation/visitors.html" target="_main" id="text">Visitors</a>
+                </div>
+                <div id="newheader">
+                    <a href="/Vacation/alumini.html" target="_main" id="text">Alumini</a>
+                </div>
+                <div id="newheader">
+                    <a href="/Vacation/search.html" target="_main" id="text">Search</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div id="grew">
+        <div id="news">
+            <div id="hov">
+                <a href="/Vacation/news.html" target="_main" id="nave">News</a>
+            </div>
+            <div id="hov">
+                <a href="/Vacation/events.html" target="_main" id="nave" >Events</a>
+            </div>
+            <div id="hov">
+                <a href="/Vacation/academics.html" target="_main"  id="nave" >Academics</a>
+            </div>
+            <div id="hov">
+                <a href="/Vacation/research.html" target="_main"  id="nave" >Research</a>
+            </div>
+            <div id="hov">
+                <a href="/Vacation/healthcare.html" target="_main"  id="nave" >Health Care</a>
+            </div>
+            <div id="hov">
+                <a href="/Vacation/admission.html" target="_main"  id="nave" style="color: brown;"><b>Admission</b></a>
+            </div>
+            <div id="hov">
+                <a href="/Vacation/about.html" target="_main" id="nave" >About</a>
+            </div>
+        </div>
+    </div>
+    <main>
+        <h1 style="text-align: center; margin-top: 50px;">
+            <b>Admission</b>
+        </h1>
+        <br>
+        <p style="text-align: center; font-size: 25px;">
+            Explore more about Himalayan University
+        </p>
+        <br>
+        <br>
+        <div style="text-align: center; background-color: black;">
+            <img src="/photos/admission.png" alt="picture of admission open" class="admissionpic">
+            <img src="/photos/exploreimg.png" alt="picture of explore more" class="explorepic">
+        </div>
+        <script>
+            document.addEventListener('DOMContentLoaded', function()
+            {
+                const firstpic = document.querySelector('.admissionpic');
+                const secondpic = document.querySelector('.explorepic');
+                let current = false;
+                let originalwidth = 1000;
+
+                function imagechange() 
+                {
+                    if (firstpic.style.display === 'none') 
+                    {
+                        secondpic.style.display = 'none';
+                        firstpic.style.display = 'block';
+                        setTimeout(() => 
+                        {
+                            firstpic.style.width = (originalWidth + zoomAmount) + 'px';
+                            setTimeout(() => 
+                            {
+                                firstpic.style.width = originalWidth + 'px';
+                            }, 500); 
+                        }, 10);
+                    } 
+                    else 
+                    {
+                        firstpic.style.display = 'none';
+                        secondpic.style.display = 'block';
+                        setTimeout(() => 
+                        {
+                            secondpic.style.width = (originalWidth + zoomAmount) + 'px';
+                            setTimeout(() => 
+                            {
+                                secondpic.style.width = originalWidth + 'px';
+                            }, 500);
+                        }, 10);
+                    }
+                }
+                setInterval(imagechange, 2000);
+            });
+        </script>
+        <hr style="height: 1px solid black; margin: 50px;">
+        <div style="display: flex; margin: 50px; font-size: 30px;">
+            <div style="text-align: center;">
+                <b>5000+</b>
+                <br>
+                <p style="font-size: 22px;">
+                    Ungraduate students
+                </p>
+            </div>
+            <div style="text-align: center;  margin-left: 300px;">
+                <b>Class of 2026</b>
+                <br>
+                <p  style="font-size: 22px;">From 50+ Countries</p>
+            </div>
+            <div style="text-align: center;  margin-left: 300px;">
+                <b>7000+</b>
+                <br>
+                <p style="font-size: 22px;">Graduate Students</p>
+            </div>
+        </div>
+        <br>
+        <hr style="height: 1px solid black; margin-left: 50px; margin-right: 50px;">
+        <br>
+        <p style="font-size: 40px; text-align: center;">
+            <b>Finanacial Aid</b>
+        </p>
+        <br>
+        <p style="font-size: 25px; text-align: center;">
+            we are making the world class affordable.
+        </p>
+        <br>
+        <div id="financialAid">
+            <div style=" text-align: center;">
+                <b style="font-size: 36px;">10%</b>
+                <br>
+                <p style="font-size: 22px;">of students will receive full scholorship based on their attendance.</p>
+            </div>
+            <div style="text-align: center;"> 
+                <b style="font-size: 36px;">Tuition Covered</b>
+                <br>
+                <p style="font-size: 22px;">
+                    for undergraduate whose family income below 100000.
+                </p>
+            </div>
+        </div>
+        <div id="secondfinancialAid">
+            <div style=" text-align: center;">
+                <b style="font-size: 36px;">Tuition and room covered</b>
+                <br>
+                <p style="font-size: 22px;">of students whose family income below Rs.1,00,000.</p>
+            </div>
+            <div> 
+                <b style="font-size: 36px; margin-right: 120px;">Graduate fund</b>
+                <br>
+                <p style="font-size: 22px;  margin-right: 0px;">
+                    based on the academic merit.
+                </p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div id="footer">
+            <div id="Follow">
+                <b>
+                    Follow us on:     
+                </b>
+            </div>
+            <div>
+                <img src="/photos/facebookIcon.png" id="fimg" alt="logo of facebook"/>
+            </div>
+            <div>
+                <img src="/photos/instagramIcon.png" id="fimg" alt="logo of instagram"/>
+            </div>
+            <div>
+                <img src="/photos/youtubeIcon.png" id="fimg" alt="logo of youtube"/>
+            </div>
+        </div>
+        <div id="main-div">
+            <div id="sub-div">
+                <h3>
+                    Admisssion:
+                </h3>
+                <br>
+                <b>Finanacial Aid</b>
+            </div>
+            <div id="sub-div">
+                <h3>
+                    Online learning:
+                </h3>
+                <br>
+                <b>Himalyan Online</b>
+            </div>
+            <div id="sub-div">
+                <h3>
+                    About Himalyan:
+                </h3>
+                <br>
+                <b>facts</b>
+            </div>
+            <div id="sub-div">
+                <br>
+                <button>Applying</button>
+                <br>
+                <br>
+                <button>Contacts</button>
+            </div>
+        </div>
+        <div id="lastdiv">
+            <div id="raid" style="margin-left: 15px;">
+                <h1>
+                <a href="/Vacation/index.html" target="_main" style="text-decoration: none; color: white;"><b>Himalayan University</b></a>
+                </h1>
+            </div>
+            <div id="raid" style="margin-top: 30px; width: 200px;">
+                <u>@Privacy and concerns</u>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

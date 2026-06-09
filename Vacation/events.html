@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div
+        {
+            font-weight: normal;
+        }
+        #nav
+        {
+            font-size: 16px;
+            margin-top: 0px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 50px;
+            margin-bottom: 0px;
+            background-color: brown;
+            color: white;
+        }
+        #full-div
+        {
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .events
+        {
+            background-color: #fefefe;
+            display: flex;
+            gap: 30px;
+            margin-left: 150px;
+            margin-bottom: 35px;
+            height: 230px;
+            width: 950px;
+            transition: all 0.3s ease-out;
+            
+        }
+        .events:hover
+        {
+            transform: translateY(-14px);
+            box-shadow: 0px 0.5px 14px -5px;
+        }
+        #picture
+        {
+            padding-top: 15px;
+            padding: 15px;
+            height: 200px;
+            width: 200px;
+            transition: transform 0.3s ease-in-out;
+        }
+        #picture:hover
+        {
+            transform: scale(1.04);
+        }
+        .readmore:hover
+        {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .cevents
+        {
+            background-color: #fefefe;
+            display: flex;
+            gap: 30px;
+            margin-left: 150px;
+            margin-bottom: 35px;
+            height: 230px;
+            width: 950px; 
+            
+            transition: all 0.3s ease-out;
+            
+        }
+        .cevents:hover
+        {
+            transform: translateY(-14px);
+            box-shadow: 0px 0.5px 14px -5px;
+        }
+        #cpicture
+        {
+            padding-top: 15px;
+            padding: 15px;
+            height: 200px;
+            width: 200px;
+            transition: transform 0.3s ease-in-out;
+        }
+        #cpicture:hover
+        {
+            transform: scale(1.04);
+        }
+        .creadmore:hover
+        {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .hevents
+        {
+            background-color: #fefefe;
+            display: flex;
+            gap: 30px;
+            margin-left: 150px;
+            margin-bottom: 35px;
+            height: 230px;
+            width: 950px; 
+            
+            transition: all 0.3s ease-out;
+            
+        }
+        .hevents:hover
+        {
+            transform: translateY(-14px);
+            box-shadow: 0px 0.5px 14px -5px;
+        }
+        #hpicture
+        {
+            padding-top: 15px;
+            padding: 15px;
+            height: 200px;
+            width: 200px;
+            transition: transform 0.3s ease-in-out;
+        }
+        #hpicture:hover
+        {
+            transform: scale(1.04);
+        }
+        .hreadmore:hover
+        {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #f5f3f3;">
+    <header>
+        <nav>
+            <div id="nav">
+                    <a href="/Vacation/main.html" target="_main" style="text-decoration: none; color: white;"><b>Himalayan University</b></a>
+            </div>
+        </nav>
+    </header>
+    <main style="background-color: rgb(231, 233, 235);">
+        <h1 style="padding-left: 40px;">
+            <b>
+                Himalayan  | <b style="color: brown;">Events
+
+            </b>
+        </h1> 
+        <hr style="height: 8px; background-color: brown;">
+        </hr>
+        <br>
+        <h1 style="color: brown; text-align: center;">
+            Upcoming Events
+        </h1>
+        <br>
+        <br>
+        <div id="full-div">
+            <div class="events">
+                <div>
+                    <img src="/photos/dashian.png" alt="picture of jamara" id="picture">
+                </div>
+                <div id="description">
+                    <h2><b><u>Dashian Festival</u></b></h2>
+                    <p>Mon, Sept 22, 2025</p>
+                    <h2>
+                        Description :
+                    </h2>
+                    <div id="first">
+                        Dashian is the most popular festival celebrated in nepal and all around the world. It is the biggest festival 
+                        for the Hindu which is celebrated by Hindus from all around the world. In Nepal, Dashian usally start
+                     at the end September and end at the begining of the October. 
+                    <span class="readmore" onclick="divExpand()" style="color: blue;">ReadMore</span>
+                    </div>
+                    <div class="hidden-content" style="display: none; margin-top: 20px;">
+                        We are celerating the dashian festival in our university this year. There is an event has been orgainzed
+                         to celebrate this festival.
+                    </div>
+                    <script>
+                        let expand = false;
+                        const originalHeight = 230;
+                        const lpadding = 15;
+
+                        function divExpand()
+                        {
+                            const first = document.querySelector('.events');
+                            const second = document.querySelector('.readmore');
+                            const third = document.querySelector('.hidden-content');
+                            const fourth = document.getElementById('picture');
+
+                        if (!expand)
+                        {
+                            first.style.height = (originalHeight +50) + 'px';
+                            fourth.style.paddingTop = (lpadding + 25) + 'px';
+                            fourth.style.transition = 'all 0.2s ease-out';
+                            setTimeout(() => {
+                            third.style.display = 'block';
+                            third.style.opacity = '1';
+                            third.style.transform = 'translateY(0)';
+                            }, 100);
+                            second.textContent = 'ReadLess.';
+                        }
+                        else
+                        {
+                            first.style.height = originalHeight + 'px';
+                            fourth.style.padding = lpadding + 'px';
+                            third.style.transition = 'all 0.4s ease-out';
+                            third.style.display = 'none';
+                            fourth.style.transition = 'all 0.2s ease-out';
+                            second.textContent = 'ReadMore';
+                        }
+                        expand = !expand;
+                        }
+                    </script>
+                </div>
+
+            </div>
+            <div class="cevents">
+                <div id="scr">
+                    <img src="/photos/christmas.png" alt="picture of word merry christmas" id="cpicture">
+                </div>
+                <div id="cdescription">
+                    <h2><b><u>Christmas</u></b></h2>
+                    <p>Thu, Dec 25, 2025</p>
+                    <h2>
+                        Description :
+                    </h2>
+                    <div id="cfirst">
+                        Christmas is one of the most popular festival celebrated all around the world. It is 
+                        celebrated on 25 December every year by christian because it is considered as the birth of Jesus 
+                        Christ, who is the son of God. People share the gifts and joy to their loving ones.
+                    <span class="creadmore" onclick="chrExpand()" style="color: blue;">ReadMore</span>
+                    </div>
+                    <div class="christmas" style="display: none; margin-top: 20px;">
+                        This year we are also celebrating this festival with exiting events and offers some exiting 
+                        gifts to the winner of that events.
+                    </div>
+                    <script>
+                        let cexpand = false;
+                        const coriginalHeight = 230;
+                        const clpadding = 15;
+
+                        function chrExpand()
+                        {
+                            const first = document.querySelector('.cevents');
+                            const second = document.querySelector('.creadmore');
+                            const third = document.querySelector('.christmas');
+                            const fourth = document.getElementById('cpicture');
+
+                            if (!cexpand)
+                            {
+                                first.style.height = (coriginalHeight +50) + 'px';
+                                fourth.style.paddingTop = (clpadding + 25) + 'px';
+                                fourth.style.transition = 'all 0.2s ease-out';
+                                setTimeout(() => {
+                                third.style.display = 'block';
+                                third.style.opacity = '1';
+                                third.style.transform = 'translateY(0)';
+                                }, 100);
+                                second.textContent = 'ReadLess.';
+                            }
+                            else
+                            {
+                                first.style.height = coriginalHeight + 'px';
+                                fourth.style.padding = clpadding + 'px';
+                                third.style.transition = 'all 0.4s ease-out';
+                                third.style.display = 'none';
+                                fourth.style.transition = 'all 0.2s ease-out';
+                                second.textContent = 'ReadMore';
+                            }
+                            cexpand = !cexpand;
+                        }
+                    </script>
+                </div>      
+            </div>  
+            <div class="hevents">
+                <div id="scr">
+                    <img src="/photos/holi.png" alt="picture of girl and boy playing holi" id="hpicture">
+                </div>
+                <div id="hdescription">
+                    <h2><b><u>Holi</u></b></h2>
+                    <p>Friday, March 2, 2026</p>
+                    <h2>
+                        Description :
+                    </h2>
+                    <div id="hfirst">
+                        Holi is one of the most popular festival celebrated around the world by putting the color on the 
+                        face of other people. It is celebrated by different types people fill the water with color in the
+                         ballon and throw on the people.
+                    <span class="hreadmore" onclick="hExpand()" style="color: blue;">ReadMore</span>
+                    </div>
+                    <div class="holi" style="display: none; margin-top: 20px;">
+                        As usally, this year also we are celebrating this holi festival in our university, we really 
+                        had a big plan for this event so don't miss this event.
+                    </div>
+                    <script>
+                        let hexpand = false;
+                        const horiginalHeight = 230;
+                        const hlpadding = 15;
+
+                        function hExpand()
+                        {
+                            const first = document.querySelector('.hevents');
+                            const second = document.querySelector('.hreadmore');
+                            const third = document.querySelector('.holi');
+                            const fourth = document.getElementById('hpicture');
+
+                            if (!hexpand)
+                            {
+                                first.style.height = (horiginalHeight +50) + 'px';
+                                fourth.style.paddingTop = (hlpadding + 25) + 'px';
+                                fourth.style.transition = 'all 0.2s ease-out';
+                                setTimeout(() => {
+                                third.style.display = 'block';
+                                third.style.opacity = '1';
+                                third.style.transform = 'translateY(0)';
+                                }, 100);
+                                second.textContent = 'ReadLess.';
+                            }
+                            else
+                            {
+                                first.style.height = horiginalHeight + 'px';
+                                fourth.style.padding = hlpadding + 'px';
+                                third.style.transition = 'all 0.4s ease-out';
+                                third.style.display = 'none';
+                                fourth.style.transition = 'all 0.2s ease-out';
+                                second.textContent = 'ReadMore';
+                            }
+                            hexpand = !hexpand;
+                        }
+                    </script>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <br>
+    <footer>
+        <div id="footer">
+            <div id="Follow">
+                <b>
+                    Follow us on:     
+                </b>
+            </div>
+            <div>
+                <img src="/photos/facebookIcon.png" id="fimg" alt="logo of facebook"/>
+            </div>
+            <div>
+                <img src="/photos/instagramIcon.png" id="fimg" alt="logo of instagram"/>
+            </div>
+            <div>
+                <img src="/photos/youtubeIcon.png" id="fimg" alt="logo of youtube"/>
+            </div>
+        </div>
+        <div id="main-div">
+            <div id="sub-div">
+                <h3>
+                    Admisssion:
+                </h3>
+                <br>
+                <b>Finanacial Aid</b>
+            </div>
+            <div id="sub-div">
+                <h3>
+                    Online learning:
+                </h3>
+                <br>
+                <b>Himalyan Online</b>
+            </div>
+            <div id="sub-div">
+                <h3>
+                    About Himalyan:
+                </h3>
+                <br>
+                <b>facts</b>
+            </div>
+            <div id="sub-div">
+                <br>
+                <button>Applying</button>
+                <br>
+                <br>
+                <button>Contacts</button>
+            </div>
+        </div>
+        <div id="lastdiv">
+            <div id="raid" style="margin-left: 15px;">
+                <h1>
+                <a href="/Vacation/index.html" target="_main" style="text-decoration: none; color: white;"><b>Himalayan University</b></a>
+                </h1>
+            </div>
+            <div id="raid" style="margin-top: 30px; width: 200px;">
+                <u>@Privacy and concerns</u>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

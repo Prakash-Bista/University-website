@@ -1,0 +1,147 @@
+body
+{
+    margin: 0px;
+    
+    overscroll-behavior: none;
+    scroll-behavior: smooth;
+}
+#name
+{
+    height: 45px;
+    display: flex;
+    justify-content:space-between;
+    font-size: 30px;
+    line-height: 30px;
+    background-color: brown;
+    color: white;
+    
+}
+#main_menu
+{
+    
+    justify-content: center;
+    display: flex;
+    font-size: 15px;
+    
+}
+#newheader
+{
+    padding-top: 5px;
+    padding-right: 25.5px;
+    padding-left: 25.5px;
+}
+#newheader:hover
+{
+    background-color: rgb(133, 29, 29);
+    
+}
+#who
+{
+    padding-top: 8px;
+    padding-left: 15px;
+}
+#grew
+{
+    box-shadow: 0px 4px 8px 0px rgba(0,0,0,0.2);
+}
+#text
+{
+    text-decoration: none;
+    color: white;
+    
+}
+#text:hover
+{
+    text-decoration: underline;
+}
+#news
+{
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    font-size: 30px; 
+    background-color: white;
+}
+#hov
+{
+    margin-top: 6px;
+    padding-bottom: 8px;
+    font-size: 24px;
+    color: #000000;
+}
+#nave
+{
+    text-decoration: none;
+    color: #0a0404;
+}
+#nave:hover
+{
+    color: black;
+    padding-bottom: 5px;
+    border-bottom: 3px solid black;
+}
+#nave:active
+{
+    color: brown;
+    border-bottom: 3px solid brown;
+}
+#footer
+{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    background-color: rgb(237, 242, 247);
+    text-align: right;
+
+}
+#Follow
+{
+    margin-top: 4px;
+}
+#fimg
+{
+    height: 25px;
+    width: 30px;
+}
+#main-div
+{
+    display: flex;
+    justify-content: space-evenly;
+    height: 321px;
+    width: 100%;
+}
+#sub-div
+{
+    height: 400px;
+    width: 200px;
+    
+}
+button
+{
+    height: 35px;
+    width: 120px;
+}
+button:hover
+{
+    color:brown;
+}
+h3
+{
+    color: brown;
+}
+#lastdiv
+{
+    display: flex;
+    justify-content: flex-start;
+    gap: 140px;
+    height: 120px;
+    width: 100%;
+    margin-top: 0px;
+    background-color: brown;
+}
+#raid
+{
+    width: 100px;
+    color: #ffffff;
+}
